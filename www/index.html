@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>صحة - Sehheh</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    body {
+      background: #f4f7f9;
+      color: #111827;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: #0f766e;
+      color: #ffffff;
+      padding: 18px 20px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+    main {
+      flex: 1;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+    }
+    .card h2 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+      color: #0f766e;
+    }
+    .card p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #374151;
+    }
+    button {
+      background: #0f766e;
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:active {
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <header>تطبيق صحة (Sehheh)</header>
+  <main>
+    <div class="card">
+      <h2>أهلاً بك يا زيد</h2>
+      <p>هذه واجهة البداية لتطبيق صحة جاهزة للبناء عبر Capacitor على نظام أندرويد.</p>
+    </div>
+    <div class="card">
+      <h2>حالة التطبيق</h2>
+      <p id="statusText">بانتظار اختبار التشغيل...</p>
+      <br />
+      <button id="testBtn">اختبار الجاهزية</button>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("testBtn").addEventListener("click", () => {
+      document.getElementById("statusText").textContent = "التطبيق يعمل تمام وجاهز للتطوير.";
+    });
+  </script>
+</body>
+</html>
